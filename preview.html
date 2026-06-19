@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Morning Dashboard — Preview</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0f1117;
+      color: #e2e8f0;
+      min-height: 100vh;
+      padding: 24px;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 28px;
+    }
+
+    header h1 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: #fff;
+    }
+
+    header .date {
+      font-size: 0.95rem;
+      color: #94a3b8;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e2130;
+      border-radius: 14px;
+      padding: 20px 24px;
+      border: 1px solid #2d3148;
+    }
+
+    .card h2 {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #64748b;
+      margin-bottom: 16px;
+    }
+
+    /* Weather */
+    .weather-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 0;
+      border-bottom: 1px solid #2d3148;
+    }
+    .weather-row:last-child { border-bottom: none; }
+    .weather-city { font-size: 0.95rem; font-weight: 500; }
+    .weather-desc { font-size: 0.8rem; color: #94a3b8; margin-top: 2px; }
+    .weather-temp { font-size: 1.5rem; font-weight: 700; color: #60a5fa; }
+    .weather-meta { font-size: 0.75rem; color: #64748b; margin-top: 4px; text-align: right; }
+
+    /* Calendar */
+    .event-row {
+      display: flex;
+      gap: 14px;
+      align-items: flex-start;
+      padding: 10px 0;
+      border-bottom: 1px solid #2d3148;
+    }
+    .event-row:last-child { border-bottom: none; }
+    .event-time { font-size: 0.8rem; color: #60a5fa; min-width: 44px; padding-top: 2px; }
+    .event-title { font-size: 0.9rem; }
+    .event-loc { font-size: 0.75rem; color: #64748b; margin-top: 2px; }
+    .no-events { color: #64748b; font-size: 0.85rem; }
+
+    /* Markets — placeholder */
+    .market-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 9px 0;
+      border-bottom: 1px solid #2d3148;
+    }
+    .market-row:last-child { border-bottom: none; }
+    .market-name { font-size: 0.9rem; }
+    .market-sub { font-size: 0.75rem; color: #64748b; margin-top: 1px; }
+    .market-val { font-size: 0.95rem; font-weight: 600; }
+    .up { color: #34d399; }
+    .down { color: #f87171; }
+    .neutral { color: #94a3b8; }
+    .badge {
+      font-size: 0.7rem;
+      padding: 2px 7px;
+      border-radius: 99px;
+      margin-top: 3px;
+      display: inline-block;
+    }
+    .badge.up { background: #052e16; color: #34d399; }
+    .badge.down { background: #2d0a0a; color: #f87171; }
+
+    /* News — placeholder */
+    .news-item {
+      padding: 10px 0;
+      border-bottom: 1px solid #2d3148;
+    }
+    .news-item:last-child { border-bottom: none; }
+    .news-tag {
+      font-size: 0.65rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #818cf8;
+      margin-bottom: 4px;
+    }
+    .news-headline { font-size: 0.88rem; line-height: 1.4; }
+    .news-meta { font-size: 0.72rem; color: #64748b; margin-top: 3px; }
+
+    /* Daily Digest */
+    .digest {
+      background: linear-gradient(135deg, #1a1f35 0%, #1e2130 100%);
+      border: 1px solid #3b4268;
+      border-radius: 16px;
+      padding: 24px 28px;
+      margin-bottom: 24px;
+    }
+
+    .digest-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .digest-header h2 {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: #818cf8;
+    }
+
+    .digest-label {
+      font-size: 0.65rem;
+      background: #2d3465;
+      color: #a5b4fc;
+      padding: 2px 8px;
+      border-radius: 99px;
+      letter-spacing: 0.05em;
+    }
+
+    .digest-intro {
+      font-size: 1rem;
+      line-height: 1.65;
+      color: #cbd5e1;
+      margin-bottom: 20px;
+      border-left: 3px solid #4f46e5;
+      padding-left: 14px;
+    }
+
+    .digest-sections {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .digest-section h3 {
+      font-size: 0.68rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64748b;
+      margin-bottom: 10px;
+    }
+
+    .digest-item {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      margin-bottom: 8px;
+    }
+
+    .digest-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .dot-news { background: #60a5fa; }
+    .dot-market { background: #34d399; }
+    .dot-market.warn { background: #f87171; }
+    .dot-calendar { background: #a78bfa; }
+
+    .digest-item-text {
+      font-size: 0.85rem;
+      line-height: 1.45;
+      color: #94a3b8;
+    }
+
+    .digest-item-text strong {
+      color: #e2e8f0;
+      font-weight: 500;
+    }
+
+    /* Placeholder notice */
+    .placeholder-note {
+      font-size: 0.72rem;
+      color: #475569;
+      font-style: italic;
+      margin-top: 12px;
+      border-top: 1px solid #2d3148;
+      padding-top: 10px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Good morning, Pedro ☀️</h1>
+  <span class="date">Thursday, 28 May 2026</span>
+</header>
+
+<!-- DAILY DIGEST -->
+<div class="digest">
+  <div class="digest-header">
+    <h2>✦ Daily Digest</h2>
+    <span class="digest-label">AI · Generated at 06:30</span>
+  </div>
+
+  <p class="digest-intro">
+    Bom dia, Pedro. Você tem <strong>3 compromissos hoje</strong>, incluindo o ALM Committee às 09:00 e o prazo do Q2 Report.
+    Nos mercados, o destaque é o <strong>US 10Y yield subindo 4 bps</strong> para 4.38% após falas do Fed ontem — vale atenção para o seu gap de duration.
+    No cenário macro, o Fed sinalizou dois cortes antes do fim do ano, o que pode afetar suas premissas de NII.
+    No geral, um dia de agenda cheia mas manejável.
+  </p>
+
+  <div class="digest-sections">
+    <div class="digest-section">
+      <h3>📰 Notícias para ler</h3>
+      <div class="digest-item">
+        <div class="digest-dot dot-news"></div>
+        <div class="digest-item-text"><strong>Fed sinaliza dois cortes</strong> — impacto direto em premissas de NII e FTP</div>
+      </div>
+      <div class="digest-item">
+        <div class="digest-dot dot-news"></div>
+        <div class="digest-item-text"><strong>Cayman atualiza framework AML</strong> — revisão FATF se aproxima</div>
+      </div>
+      <div class="digest-item">
+        <div class="digest-dot dot-news"></div>
+        <div class="digest-item-text"><strong>Claude 4 Opus lançado</strong> — nova janela de contexto estendida</div>
+      </div>
+    </div>
+
+    <div class="digest-section">
+      <h3>📈 Mercados em destaque</h3>
+      <div class="digest-item">
+        <div class="digest-dot dot-market warn"></div>
+        <div class="digest-item-text"><strong>US 10Y +4 bps → 4.38%</strong> — yield subindo após comentários do Fed</div>
+      </div>
+      <div class="digest-item">
+        <div class="digest-dot dot-market"></div>
+        <div class="digest-item-text"><strong>EUR/USD +0.32%</strong> — dólar cedendo levemente</div>
+      </div>
+      <div class="digest-item">
+        <div class="digest-dot dot-market warn"></div>
+        <div class="digest-item-text"><strong>S&amp;P 500 −0.18%</strong> — leve recuo, sem sinal de stress</div>
+      </div>
+    </div>
+
+    <div class="digest-section">
+      <h3>📅 Sua agenda</h3>
+      <div class="digest-item">
+        <div class="digest-dot dot-calendar"></div>
+        <div class="digest-item-text"><strong>09:00</strong> ALM Committee Meeting</div>
+      </div>
+      <div class="digest-item">
+        <div class="digest-dot dot-calendar"></div>
+        <div class="digest-item-text"><strong>11:30</strong> Call — Structuring Review</div>
+      </div>
+      <div class="digest-item">
+        <div class="digest-dot dot-calendar"></div>
+        <div class="digest-item-text"><strong>All day</strong> Q2 Report Deadline</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="grid">
+
+  <!-- WEATHER — live data shape -->
+  <div class="card">
+    <h2>🌤 Weather</h2>
+
+    <div class="weather-row">
+      <div>
+        <div class="weather-city">Cayman Islands</div>
+        <div class="weather-desc">Partly cloudy</div>
+        <div class="weather-meta">Humidity 78% · Wind 18 km/h</div>
+      </div>
+      <div style="text-align:right">
+        <div class="weather-temp">29°C</div>
+        <div class="weather-meta">Feels like 33°C</div>
+      </div>
+    </div>
+
+    <div class="weather-row">
+      <div>
+        <div class="weather-city">São Paulo</div>
+        <div class="weather-desc">Light rain</div>
+        <div class="weather-meta">Humidity 85% · Wind 12 km/h</div>
+      </div>
+      <div style="text-align:right">
+        <div class="weather-temp">19°C</div>
+        <div class="weather-meta">Feels like 17°C</div>
+      </div>
+    </div>
+
+    <p class="placeholder-note">✅ Live data — module ready</p>
+  </div>
+
+  <!-- CALENDAR — live data shape -->
+  <div class="card">
+    <h2>📅 Today's Calendar</h2>
+
+    <div class="event-row">
+      <div class="event-time">09:00</div>
+      <div>
+        <div class="event-title">ALM Committee Meeting</div>
+        <div class="event-loc">Conference Room B</div>
+      </div>
+    </div>
+    <div class="event-row">
+      <div class="event-time">11:30</div>
+      <div>
+        <div class="event-title">Call — Structuring Review</div>
+      </div>
+    </div>
+    <div class="event-row">
+      <div class="event-time">All day</div>
+      <div>
+        <div class="event-title">Q2 Report Deadline</div>
+      </div>
+    </div>
+
+    <p class="placeholder-note">✅ Live data — module ready · Events above are sample data</p>
+  </div>
+
+  <!-- MARKETS — coming next -->
+  <div class="card">
+    <h2>📈 Markets</h2>
+
+    <div class="market-row">
+      <div>
+        <div class="market-name">Fed Funds Rate</div>
+        <div class="market-sub">US Policy Rate</div>
+      </div>
+      <div style="text-align:right">
+        <div class="market-val neutral">4.50%</div>
+        <span class="badge neutral">Unchanged</span>
+      </div>
+    </div>
+
+    <div class="market-row">
+      <div>
+        <div class="market-name">USD / EUR</div>
+        <div class="market-sub">FX Rate</div>
+      </div>
+      <div style="text-align:right">
+        <div class="market-val up">1.0842</div>
+        <span class="badge up">+0.32%</span>
+      </div>
+    </div>
+
+    <div class="market-row">
+      <div>
+        <div class="market-name">S&amp;P 500</div>
+        <div class="market-sub">US Equities</div>
+      </div>
+      <div style="text-align:right">
+        <div class="market-val down">5,247</div>
+        <span class="badge down">−0.18%</span>
+      </div>
+    </div>
+
+    <div class="market-row">
+      <div>
+        <div class="market-name">US 10Y Yield</div>
+        <div class="market-sub">Treasury</div>
+      </div>
+      <div style="text-align:right">
+        <div class="market-val up">4.38%</div>
+        <span class="badge up">+4 bps</span>
+      </div>
+    </div>
+
+    <p class="placeholder-note">⏳ Sample data — module coming next</p>
+  </div>
+
+  <!-- NEWS — coming soon -->
+  <div class="card">
+    <h2>📰 News Digest</h2>
+
+    <div class="news-item">
+      <div class="news-tag">Macro</div>
+      <div class="news-headline">Fed holds rates; signals two cuts before year-end</div>
+      <div class="news-meta">Reuters · 2h ago</div>
+    </div>
+
+    <div class="news-item">
+      <div class="news-tag">AI & Tech</div>
+      <div class="news-headline">Anthropic releases Claude 4 Opus with extended context window</div>
+      <div class="news-meta">The Verge · 4h ago</div>
+    </div>
+
+    <div class="news-item">
+      <div class="news-tag">Cayman</div>
+      <div class="news-headline">Cayman Islands updates AML framework ahead of FATF review</div>
+      <div class="news-meta">Cayman Compass · 6h ago</div>
+    </div>
+
+    <p class="placeholder-note">⏳ Sample data — module coming soon</p>
+  </div>
+
+</div>
+
+</body>
+</html>

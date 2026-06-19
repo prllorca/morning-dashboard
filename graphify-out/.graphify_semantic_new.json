@@ -1,0 +1,458 @@
+{
+  "nodes": [
+    {
+      "id": "morning_dashboard_calendar_module",
+      "label": "calendar_module.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_calendar_module_get_credentials",
+      "label": "get_credentials()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": "line 12",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_calendar_module_get_calendar_events",
+      "label": "get_calendar_events()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": "line 26",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_news_module",
+      "label": "news_module.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_news_module_get_news",
+      "label": "get_news()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 33",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_news_module_print_news",
+      "label": "print_news()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 63",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_news_module_format_news_for_telegram",
+      "label": "format_news_for_telegram()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 75",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_telegram_bot",
+      "label": "telegram_bot.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\telegram_bot.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_telegram_bot_send_message",
+      "label": "send_message()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\telegram_bot.py",
+      "source_location": "line 7",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_weather",
+      "label": "weather.py",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\weather.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_weather_get_weather_for",
+      "label": "get_weather_for()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\weather.py",
+      "source_location": "line 19",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_weather_get_weather",
+      "label": "get_weather()",
+      "file_type": "code",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\weather.py",
+      "source_location": "line 49",
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_session_history",
+      "label": "SESSION_HISTORY.md",
+      "file_type": "document",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "morning_dashboard_preview",
+      "label": "preview.html",
+      "file_type": "document",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\preview.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_open_meteo_api",
+      "label": "Open-Meteo API",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\weather.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_google_calendar_api",
+      "label": "Google Calendar API",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_telegram_bot_api",
+      "label": "Telegram Bot API",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\telegram_bot.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_rss_feed_aggregation",
+      "label": "RSS Feed Aggregation",
+      "file_type": "concept",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_oauth2_flow",
+      "label": "OAuth 2.0 Authorization Flow",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    },
+    {
+      "id": "concept_morning_dashboard_architecture",
+      "label": "Morning Dashboard Architecture",
+      "file_type": "rationale",
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null
+    }
+  ],
+  "edges": [
+    {
+      "source": "morning_dashboard_calendar_module_get_calendar_events",
+      "target": "morning_dashboard_calendar_module_get_credentials",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": "line 27",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_news_module_print_news",
+      "target": "morning_dashboard_news_module_get_news",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 64",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_news_module_format_news_for_telegram",
+      "target": "morning_dashboard_news_module_get_news",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 75",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_weather_get_weather",
+      "target": "morning_dashboard_weather_get_weather_for",
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\weather.py",
+      "source_location": "line 50",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_weather_get_weather_for",
+      "target": "concept_open_meteo_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\weather.py",
+      "source_location": "line 21",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_calendar_module_get_credentials",
+      "target": "concept_oauth2_flow",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": "line 12",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_calendar_module_get_calendar_events",
+      "target": "concept_google_calendar_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\calendar_module.py",
+      "source_location": "line 28",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_telegram_bot_send_message",
+      "target": "concept_telegram_bot_api",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\telegram_bot.py",
+      "source_location": "line 8",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_news_module_get_news",
+      "target": "concept_rss_feed_aggregation",
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 33",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_news_module_format_news_for_telegram",
+      "target": "morning_dashboard_telegram_bot_send_message",
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\news_module.py",
+      "source_location": "line 75",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_session_history",
+      "target": "morning_dashboard_weather",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": "line 20",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_session_history",
+      "target": "morning_dashboard_calendar_module",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": "line 26",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_session_history",
+      "target": "concept_morning_dashboard_architecture",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": "line 1",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_preview",
+      "target": "morning_dashboard_weather",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\preview.html",
+      "source_location": "line 298",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_preview",
+      "target": "morning_dashboard_calendar_module",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\preview.html",
+      "source_location": "line 328",
+      "weight": 1.0
+    },
+    {
+      "source": "morning_dashboard_preview",
+      "target": "morning_dashboard_news_module",
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\preview.html",
+      "source_location": "line 406",
+      "weight": 1.0
+    },
+    {
+      "source": "concept_morning_dashboard_architecture",
+      "target": "morning_dashboard_weather",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "concept_morning_dashboard_architecture",
+      "target": "morning_dashboard_calendar_module",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "concept_morning_dashboard_architecture",
+      "target": "morning_dashboard_news_module",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0
+    },
+    {
+      "source": "concept_morning_dashboard_architecture",
+      "target": "morning_dashboard_telegram_bot",
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "morning_dashboard_core_modules",
+      "label": "Morning Dashboard Core Python Modules",
+      "nodes": [
+        "morning_dashboard_weather",
+        "morning_dashboard_calendar_module",
+        "morning_dashboard_news_module",
+        "morning_dashboard_telegram_bot"
+      ],
+      "relation": "implement",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md"
+    },
+    {
+      "id": "morning_dashboard_external_apis",
+      "label": "External API Integrations",
+      "nodes": [
+        "concept_open_meteo_api",
+        "concept_google_calendar_api",
+        "concept_telegram_bot_api",
+        "concept_rss_feed_aggregation"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md"
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

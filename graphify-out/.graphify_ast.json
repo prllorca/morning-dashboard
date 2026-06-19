@@ -1,0 +1,306 @@
+{
+  "nodes": [
+    {
+      "id": "calendar_module",
+      "label": "calendar_module.py",
+      "file_type": "code",
+      "source_file": "calendar_module.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "calendar_module_get_credentials",
+      "label": "get_credentials()",
+      "file_type": "code",
+      "source_file": "calendar_module.py",
+      "source_location": "L12",
+      "_origin": "ast"
+    },
+    {
+      "id": "calendar_module_get_calendar_events",
+      "label": "get_calendar_events()",
+      "file_type": "code",
+      "source_file": "calendar_module.py",
+      "source_location": "L26",
+      "_origin": "ast"
+    },
+    {
+      "id": "news_module",
+      "label": "news_module.py",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "news_module_get_news",
+      "label": "get_news()",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L33",
+      "_origin": "ast"
+    },
+    {
+      "id": "news_module_print_news",
+      "label": "print_news()",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L63",
+      "_origin": "ast"
+    },
+    {
+      "id": "news_module_format_news_for_telegram",
+      "label": "format_news_for_telegram()",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L75",
+      "_origin": "ast"
+    },
+    {
+      "id": "telegram_bot",
+      "label": "telegram_bot.py",
+      "file_type": "code",
+      "source_file": "telegram_bot.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "telegram_bot_send_message",
+      "label": "send_message()",
+      "file_type": "code",
+      "source_file": "telegram_bot.py",
+      "source_location": "L7",
+      "_origin": "ast"
+    },
+    {
+      "id": "weather",
+      "label": "weather.py",
+      "file_type": "code",
+      "source_file": "weather.py",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "weather_get_weather_for",
+      "label": "get_weather_for()",
+      "file_type": "code",
+      "source_file": "weather.py",
+      "source_location": "L19",
+      "_origin": "ast"
+    },
+    {
+      "id": "weather_get_weather",
+      "label": "get_weather()",
+      "file_type": "code",
+      "source_file": "weather.py",
+      "source_location": "L49",
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "calendar_module",
+      "target": "os",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "datetime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "google_oauth2_credentials",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L3",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "google_auth_oauthlib_flow",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L4",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "google_auth_transport_requests",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "googleapiclient_discovery",
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L6",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "calendar_module_get_credentials",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L12",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module",
+      "target": "calendar_module_get_calendar_events",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L26",
+      "weight": 1.0
+    },
+    {
+      "source": "calendar_module_get_calendar_events",
+      "target": "calendar_module_get_credentials",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L27",
+      "weight": 1.0
+    },
+    {
+      "source": "news_module",
+      "target": "feedparser",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "news_module",
+      "target": "news_module_get_news",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "news_module",
+      "target": "news_module_print_news",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L63",
+      "weight": 1.0
+    },
+    {
+      "source": "news_module",
+      "target": "news_module_format_news_for_telegram",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L75",
+      "weight": 1.0
+    },
+    {
+      "source": "news_module_print_news",
+      "target": "news_module_get_news",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L64",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_bot",
+      "target": "requests",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "telegram_bot.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_bot",
+      "target": "datetime",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "telegram_bot.py",
+      "source_location": "L2",
+      "weight": 1.0
+    },
+    {
+      "source": "telegram_bot",
+      "target": "telegram_bot_send_message",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "telegram_bot.py",
+      "source_location": "L7",
+      "weight": 1.0
+    },
+    {
+      "source": "weather",
+      "target": "requests",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "weather.py",
+      "source_location": "L1",
+      "weight": 1.0
+    },
+    {
+      "source": "weather",
+      "target": "weather_get_weather_for",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "weather.py",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "weather",
+      "target": "weather_get_weather",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "weather.py",
+      "source_location": "L49",
+      "weight": 1.0
+    },
+    {
+      "source": "weather_get_weather",
+      "target": "weather_get_weather_for",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "weather.py",
+      "source_location": "L51",
+      "weight": 1.0
+    }
+  ],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

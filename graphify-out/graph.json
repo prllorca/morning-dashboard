@@ -1,0 +1,577 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {
+    "hyperedges": [
+      {
+        "id": "morning_dashboard_core_modules",
+        "label": "Morning Dashboard Core Python Modules",
+        "nodes": [
+          "morning_dashboard_weather",
+          "morning_dashboard_calendar_module",
+          "morning_dashboard_news_module",
+          "morning_dashboard_telegram_bot"
+        ],
+        "relation": "implement",
+        "confidence": "INFERRED",
+        "confidence_score": 0.95,
+        "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md"
+      },
+      {
+        "id": "morning_dashboard_external_apis",
+        "label": "External API Integrations",
+        "nodes": [
+          "concept_open_meteo_api",
+          "concept_google_calendar_api",
+          "concept_telegram_bot_api",
+          "concept_rss_feed_aggregation"
+        ],
+        "relation": "participate_in",
+        "confidence": "INFERRED",
+        "confidence_score": 0.85,
+        "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md"
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "label": "calendar_module.py",
+      "file_type": "code",
+      "source_file": "calendar_module.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "calendar_module",
+      "community": 0,
+      "norm_label": "calendar_module.py"
+    },
+    {
+      "label": "get_credentials()",
+      "file_type": "code",
+      "source_file": "calendar_module.py",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "calendar_module_get_credentials",
+      "community": 0,
+      "norm_label": "get_credentials()"
+    },
+    {
+      "label": "get_calendar_events()",
+      "file_type": "code",
+      "source_file": "calendar_module.py",
+      "source_location": "L26",
+      "_origin": "ast",
+      "id": "calendar_module_get_calendar_events",
+      "community": 0,
+      "norm_label": "get_calendar_events()"
+    },
+    {
+      "label": "news_module.py",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "news_module",
+      "community": 2,
+      "norm_label": "news_module.py"
+    },
+    {
+      "label": "get_news()",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "news_module_get_news",
+      "community": 2,
+      "norm_label": "get_news()"
+    },
+    {
+      "label": "print_news()",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L63",
+      "_origin": "ast",
+      "id": "news_module_print_news",
+      "community": 2,
+      "norm_label": "print_news()"
+    },
+    {
+      "label": "format_news_for_telegram()",
+      "file_type": "code",
+      "source_file": "news_module.py",
+      "source_location": "L75",
+      "_origin": "ast",
+      "id": "news_module_format_news_for_telegram",
+      "community": 2,
+      "norm_label": "format_news_for_telegram()"
+    },
+    {
+      "label": "telegram_bot.py",
+      "file_type": "code",
+      "source_file": "telegram_bot.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "telegram_bot",
+      "community": 3,
+      "norm_label": "telegram_bot.py"
+    },
+    {
+      "label": "send_message()",
+      "file_type": "code",
+      "source_file": "telegram_bot.py",
+      "source_location": "L7",
+      "_origin": "ast",
+      "id": "telegram_bot_send_message",
+      "community": 3,
+      "norm_label": "send_message()"
+    },
+    {
+      "label": "weather.py",
+      "file_type": "code",
+      "source_file": "weather.py",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "weather",
+      "community": 1,
+      "norm_label": "weather.py"
+    },
+    {
+      "label": "get_weather_for()",
+      "file_type": "code",
+      "source_file": "weather.py",
+      "source_location": "L19",
+      "_origin": "ast",
+      "id": "weather_get_weather_for",
+      "community": 1,
+      "norm_label": "get_weather_for()"
+    },
+    {
+      "label": "get_weather()",
+      "file_type": "code",
+      "source_file": "weather.py",
+      "source_location": "L49",
+      "_origin": "ast",
+      "id": "weather_get_weather",
+      "community": 1,
+      "norm_label": "get_weather()"
+    },
+    {
+      "label": "SESSION_HISTORY.md",
+      "file_type": "document",
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "morning_dashboard_session_history",
+      "community": 0,
+      "norm_label": "session_history.md"
+    },
+    {
+      "label": "preview.html",
+      "file_type": "document",
+      "source_file": "preview.html",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "morning_dashboard_preview",
+      "community": 1,
+      "norm_label": "preview.html"
+    },
+    {
+      "label": "Open-Meteo API",
+      "file_type": "concept",
+      "source_file": "weather.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_open_meteo_api",
+      "community": 1,
+      "norm_label": "open-meteo api"
+    },
+    {
+      "label": "Google Calendar API",
+      "file_type": "concept",
+      "source_file": "calendar_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_google_calendar_api",
+      "community": 0,
+      "norm_label": "google calendar api"
+    },
+    {
+      "label": "Telegram Bot API",
+      "file_type": "concept",
+      "source_file": "telegram_bot.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_telegram_bot_api",
+      "community": 3,
+      "norm_label": "telegram bot api"
+    },
+    {
+      "label": "RSS Feed Aggregation",
+      "file_type": "concept",
+      "source_file": "news_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_rss_feed_aggregation",
+      "community": 2,
+      "norm_label": "rss feed aggregation"
+    },
+    {
+      "label": "OAuth 2.0 Authorization Flow",
+      "file_type": "rationale",
+      "source_file": "calendar_module.py",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_oauth2_flow",
+      "community": 0,
+      "norm_label": "oauth 2.0 authorization flow"
+    },
+    {
+      "label": "Morning Dashboard Architecture",
+      "file_type": "rationale",
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": null,
+      "source_url": null,
+      "captured_at": null,
+      "author": null,
+      "contributor": null,
+      "id": "concept_morning_dashboard_architecture",
+      "community": 0,
+      "norm_label": "morning dashboard architecture"
+    }
+  ],
+  "links": [
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L26",
+      "weight": 1.0,
+      "source": "calendar_module",
+      "target": "calendar_module_get_calendar_events",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "L12",
+      "weight": 1.0,
+      "source": "calendar_module",
+      "target": "calendar_module_get_credentials",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "concept_morning_dashboard_architecture",
+      "target": "calendar_module"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "preview.html",
+      "source_location": "line 328",
+      "weight": 1.0,
+      "source": "morning_dashboard_preview",
+      "target": "calendar_module"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": "line 26",
+      "weight": 1.0,
+      "source": "morning_dashboard_session_history",
+      "target": "calendar_module"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "calendar_module.py",
+      "source_location": "line 27",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "calendar_module_get_calendar_events",
+      "target": "calendar_module_get_credentials"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "calendar_module.py",
+      "source_location": "line 12",
+      "weight": 1.0,
+      "source": "calendar_module_get_credentials",
+      "target": "concept_oauth2_flow"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "calendar_module.py",
+      "source_location": "line 28",
+      "weight": 1.0,
+      "source": "calendar_module_get_calendar_events",
+      "target": "concept_google_calendar_api"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "concept_morning_dashboard_architecture",
+      "target": "news_module"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "preview.html",
+      "source_location": "line 406",
+      "weight": 1.0,
+      "source": "morning_dashboard_preview",
+      "target": "news_module"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L75",
+      "weight": 1.0,
+      "source": "news_module",
+      "target": "news_module_format_news_for_telegram",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "news_module",
+      "target": "news_module_get_news",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "news_module.py",
+      "source_location": "L63",
+      "weight": 1.0,
+      "source": "news_module",
+      "target": "news_module_print_news",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "news_module.py",
+      "source_location": "line 75",
+      "weight": 1.0,
+      "source": "news_module_format_news_for_telegram",
+      "target": "news_module_get_news"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "news_module.py",
+      "source_location": "line 33",
+      "weight": 1.0,
+      "source": "news_module_get_news",
+      "target": "concept_rss_feed_aggregation"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "news_module.py",
+      "source_location": "L64",
+      "weight": 1.0,
+      "context": "call",
+      "source": "news_module_print_news",
+      "target": "news_module_get_news"
+    },
+    {
+      "relation": "shares_data_with",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "news_module.py",
+      "source_location": "line 75",
+      "weight": 1.0,
+      "source": "news_module_format_news_for_telegram",
+      "target": "telegram_bot_send_message"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "concept_morning_dashboard_architecture",
+      "target": "telegram_bot"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "telegram_bot.py",
+      "source_location": "L7",
+      "weight": 1.0,
+      "source": "telegram_bot",
+      "target": "telegram_bot_send_message",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "telegram_bot.py",
+      "source_location": "line 8",
+      "weight": 1.0,
+      "source": "telegram_bot_send_message",
+      "target": "concept_telegram_bot_api"
+    },
+    {
+      "relation": "conceptually_related_to",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": null,
+      "weight": 1.0,
+      "source": "concept_morning_dashboard_architecture",
+      "target": "weather"
+    },
+    {
+      "relation": "references",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "preview.html",
+      "source_location": "line 298",
+      "weight": 1.0,
+      "source": "morning_dashboard_preview",
+      "target": "weather"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": "line 20",
+      "weight": 1.0,
+      "source": "morning_dashboard_session_history",
+      "target": "weather"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "weather.py",
+      "source_location": "L49",
+      "weight": 1.0,
+      "source": "weather",
+      "target": "weather_get_weather",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "weather.py",
+      "source_location": "L19",
+      "weight": 1.0,
+      "source": "weather",
+      "target": "weather_get_weather_for",
+      "confidence_score": 1.0
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "weather.py",
+      "source_location": "L51",
+      "weight": 1.0,
+      "context": "call",
+      "source": "weather_get_weather",
+      "target": "weather_get_weather_for"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "weather.py",
+      "source_location": "line 21",
+      "weight": 1.0,
+      "source": "weather_get_weather_for",
+      "target": "concept_open_meteo_api"
+    },
+    {
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "SESSION_HISTORY.md",
+      "source_location": "line 1",
+      "weight": 1.0,
+      "source": "morning_dashboard_session_history",
+      "target": "concept_morning_dashboard_architecture"
+    }
+  ],
+  "hyperedges": [
+    {
+      "id": "morning_dashboard_core_modules",
+      "label": "Morning Dashboard Core Python Modules",
+      "nodes": [
+        "morning_dashboard_weather",
+        "morning_dashboard_calendar_module",
+        "morning_dashboard_news_module",
+        "morning_dashboard_telegram_bot"
+      ],
+      "relation": "implement",
+      "confidence": "INFERRED",
+      "confidence_score": 0.95,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md"
+    },
+    {
+      "id": "morning_dashboard_external_apis",
+      "label": "External API Integrations",
+      "nodes": [
+        "concept_open_meteo_api",
+        "concept_google_calendar_api",
+        "concept_telegram_bot_api",
+        "concept_rss_feed_aggregation"
+      ],
+      "relation": "participate_in",
+      "confidence": "INFERRED",
+      "confidence_score": 0.85,
+      "source_file": "C:\\Users\\pedro\\projects\\ClaudeCode\\morning-dashboard\\SESSION_HISTORY.md"
+    }
+  ]
+}
