@@ -154,7 +154,7 @@ def _build_alerts(forecast: list, upcoming_events: list) -> list:
     alerts = []
 
     # Kitesurf alert — any day this week with ideal wind
-    kite_days = [d for d in forecast if 18 <= d["wind_kmh"] <= 35 and d["rain_pct"] <= 50]
+    kite_days = [d for d in forecast if d["is_weekend"] and 18 <= d["wind_kmh"] <= 35 and d["rain_pct"] <= 50]
     if kite_days:
         best = max(kite_days, key=lambda d: d["wind_kmh"])
         alerts.append(f"🪁 Vento {best['wind_kmh']} km/h previsto {best['day_name']} — condições de kitesurf em Barkers!")
@@ -165,9 +165,10 @@ def _build_alerts(forecast: list, upcoming_events: list) -> list:
         day = calm_weekends[0]
         alerts.append(f"🤿 Mar calmo no {day['day_name']} — ótimo para mergulho ou wakeboard!")
 
-    # Event alerts
+    # Only alert on events within 30 days
     for event in upcoming_events:
-        alerts.append(f"🏆 {event['name']} em {event['days_away']} dias — {event['url']}")
+        if event["days_away"] <= 30:
+            alerts.append(f"🏆 {event['name']} em {event['days_away']} dias — {event['url']}")
 
     return alerts
 
@@ -177,7 +178,10 @@ def get_sports_data() -> dict:
     forecast = _aggregate_days(raw)
     for day in forecast:
         day["sports"] = _recommend_sports(day)
-    upcoming = get_upcoming_events(30)
+    # Convert date to ISO string for JSON serialization
+    for day in forecast:
+        day["date"] = day["date"].isoformat()
+    upcoming = get_upcoming_events(90)
     alerts = _build_alerts(forecast, upcoming)
     return {
         "forecast": forecast,

@@ -621,7 +621,7 @@ function renderSportsGrid(forecast) {
       <div class="sports-day-date">${d.date.slice(5)}</div>
       <div class="sports-weather-icon">${d.weather_icon}</div>
       <div class="sports-temp">${d.temp_max}°C</div>
-      <div class="sports-wind">💨 ${d.wind_kmh}</div>
+      <div class="sports-wind">💨 ${d.wind_kmh} km/h</div>
       <div class="sports-icons">
         ${d.sports.length ? d.sports.map(s => s.split(" ")[0]).join("<br>") : '<span class="no-sport">—</span>'}
       </div>
