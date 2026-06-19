@@ -1,13 +1,12 @@
 import datetime
+import os
 import sys
 import requests
+from dotenv import load_dotenv
 from events_calendar import get_upcoming_events
 
-# Ensure UTF-8 output on Windows for emoji support
-if sys.stdout.encoding != "utf-8":
-    sys.stdout.reconfigure(encoding="utf-8")
-
-WINDY_API_KEY = "eHqDXRCXMzNcbUVNUJJmg3ttCOECPJXn"
+load_dotenv(os.path.join(os.path.dirname(__file__), ".env"))
+WINDY_API_KEY = os.getenv("WINDY_API_KEY", "")
 WINDY_URL = "https://api.windy.com/api/point-forecast/v2"
 LAT = 19.2869
 LON = -81.3674
@@ -76,7 +75,7 @@ def _aggregate_days(data: dict) -> list:
     days = {}
 
     for i, ts in enumerate(timestamps):
-        dt = datetime.datetime.utcfromtimestamp(ts / 1000)
+        dt = datetime.datetime.fromtimestamp(ts / 1000, tz=datetime.timezone.utc)
         day = dt.date()
         if day < today or (day - today).days >= 7:
             continue
@@ -98,13 +97,13 @@ def _aggregate_days(data: dict) -> list:
         wave_heights = d.get("wave_heights", [0])
         total = d.get("total", 1) or 1
         rain_pct = round(d.get("rain_counts", 0) / total * 100)
-        wind_avg = round(sum(wind_speeds) / len(wind_speeds), 1)
+        wind_max = round(max(wind_speeds), 1)
         wave_avg = round(sum(wave_heights) / len(wave_heights), 2)
         temp_max = round(max(d.get("temps", [29])))
 
         if rain_pct > 50:
             icon = "🌧️"
-        elif wind_avg > 25:
+        elif wind_max > 25:
             icon = "💨"
         elif rain_pct > 20:
             icon = "⛅"
@@ -116,7 +115,7 @@ def _aggregate_days(data: dict) -> list:
             "day_name": DAYS_PT[day.weekday()],
             "is_weekend": day.weekday() >= 5,
             "temp_max": temp_max,
-            "wind_kmh": wind_avg,
+            "wind_kmh": wind_max,
             "wave_height": wave_avg,
             "rain_pct": rain_pct,
             "weather_icon": icon,
@@ -188,6 +187,9 @@ def get_sports_data() -> dict:
 
 
 if __name__ == "__main__":
+    # Ensure UTF-8 output on Windows for emoji support
+    if sys.stdout.encoding != "utf-8":
+        sys.stdout.reconfigure(encoding="utf-8")
     data = get_sports_data()
     print("=== ALERTAS ===")
     for a in data["alerts"]:
