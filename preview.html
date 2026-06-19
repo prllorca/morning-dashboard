@@ -218,6 +218,130 @@
       border-top: 1px solid #2d3148;
       padding-top: 10px;
     }
+
+    /* Alert Banner */
+    .alert-banner {
+      margin-bottom: 20px;
+    }
+    .alert-item {
+      background: #f59e0b;
+      color: #1a1200;
+      border-radius: 10px;
+      padding: 12px 18px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .alert-item a {
+      color: #1a1200;
+      text-decoration: underline;
+      margin-left: auto;
+      font-size: 0.8rem;
+      white-space: nowrap;
+    }
+
+    /* Sports Week Card */
+    .sports-grid {
+      display: grid;
+      grid-template-columns: repeat(7, 1fr);
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .sports-day {
+      background: #161b2e;
+      border-radius: 10px;
+      padding: 10px 6px;
+      text-align: center;
+      border: 1px solid #2d3148;
+      min-width: 0;
+    }
+    .sports-day.weekend {
+      background: #1a2040;
+      border-color: #3b4268;
+    }
+    .sports-day-name {
+      font-size: 0.6rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #64748b;
+      margin-bottom: 4px;
+    }
+    .sports-day-date {
+      font-size: 0.65rem;
+      color: #475569;
+      margin-bottom: 6px;
+    }
+    .sports-weather-icon {
+      font-size: 1.2rem;
+      margin-bottom: 2px;
+    }
+    .sports-temp {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: #60a5fa;
+      margin-bottom: 2px;
+    }
+    .sports-wind {
+      font-size: 0.65rem;
+      color: #64748b;
+      margin-bottom: 6px;
+    }
+    .sports-icons {
+      font-size: 0.85rem;
+      line-height: 1.6;
+    }
+    .no-sport {
+      font-size: 0.65rem;
+      color: #374151;
+      margin-top: 4px;
+    }
+
+    /* Events Card */
+    .event-list-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 0;
+      border-bottom: 1px solid #2d3148;
+    }
+    .event-list-item:last-child { border-bottom: none; }
+    .event-badge {
+      font-size: 0.65rem;
+      padding: 2px 7px;
+      border-radius: 99px;
+      background: #1e3a5f;
+      color: #60a5fa;
+      white-space: nowrap;
+    }
+    .event-list-name {
+      font-size: 0.88rem;
+      flex: 1;
+    }
+    .event-list-date {
+      font-size: 0.75rem;
+      color: #64748b;
+      white-space: nowrap;
+    }
+    .event-cal-btn {
+      background: #1e3a5f;
+      color: #60a5fa;
+      border: none;
+      border-radius: 6px;
+      padding: 4px 8px;
+      font-size: 0.7rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .event-cal-btn:hover { background: #2a4f7a; }
+    .events-footer {
+      margin-top: 12px;
+      font-size: 0.72rem;
+      color: #475569;
+    }
+    .events-footer a { color: #60a5fa; text-decoration: none; }
   </style>
 </head>
 <body>
@@ -226,6 +350,9 @@
   <h1>Good morning, Pedro ☀️</h1>
   <span class="date">Thursday, 28 May 2026</span>
 </header>
+
+<!-- SPORTS ALERTS BANNER -->
+<div class="alert-banner" id="alert-banner"></div>
 
 <!-- DAILY DIGEST -->
 <div class="digest">
@@ -428,7 +555,100 @@
     <p class="placeholder-note">⏳ Sample data — module coming soon</p>
   </div>
 
+
+  <!-- SPORTS WEEK -->
+  <div class="card" style="grid-column: 1 / -1;">
+    <h2>🏄 Esportes da Semana</h2>
+    <div class="sports-grid" id="sports-grid">
+      <div style="color:#475569;font-size:0.8rem;">Carregando previsão...</div>
+    </div>
+  </div>
+
+  <!-- UPCOMING EVENTS -->
+  <div class="card">
+    <h2>🏆 Próximos Eventos</h2>
+    <div id="events-list">
+      <div style="color:#475569;font-size:0.8rem;">Carregando eventos...</div>
+    </div>
+    <div class="events-footer">
+      Ver calendário completo:
+      <a href="https://racecaribbean.com/events" target="_blank">racecaribbean.com</a> ·
+      <a href="https://caymanactive.com/events/" target="_blank">caymanactive.com</a>
+    </div>
+  </div>
+
 </div>
+
+<script>
+// ── Static demo data — replace with Python-generated JSON in production ──
+const SPORTS_DATA = {
+  alerts: [
+    "🪁 Vento 22 km/h previsto Sábado — condições de kitesurf em Barkers!",
+    "🤿 Mar calmo no Domingo — ótimo para mergulho ou wakeboard!",
+    "🏆 Wind of Hope 5K em 9 dias — https://racecaribbean.com/events"
+  ],
+  forecast: [
+    { day_name: "Quinta",  date: "2026-06-19", is_weekend: false, temp_max: 30, wind_kmh: 19.2, wave_height: 0.3, rain_pct: 10,  weather_icon: "☀️",  sports: ["🏃 Corrida", "🚴 Pedal", "🏊 Natação"] },
+    { day_name: "Sexta",   date: "2026-06-20", is_weekend: false, temp_max: 29, wind_kmh: 22.1, wave_height: 0.4, rain_pct: 25,  weather_icon: "⛅",  sports: ["🏃 Corrida", "🚴 Pedal", "🏊 Natação"] },
+    { day_name: "Sábado",  date: "2026-06-21", is_weekend: true,  temp_max: 30, wind_kmh: 23.5, wave_height: 0.2, rain_pct: 5,   weather_icon: "☀️",  sports: ["🪁 Kitesurf", "🤿 Mergulho", "🏄 Wakeboard", "🏃 Corrida", "🚴 Pedal", "🏊 Natação"] },
+    { day_name: "Domingo", date: "2026-06-22", is_weekend: true,  temp_max: 31, wind_kmh: 18.0, wave_height: 0.2, rain_pct: 5,   weather_icon: "☀️",  sports: ["🤿 Mergulho", "🏄 Wakeboard", "🏃 Corrida", "🚴 Pedal", "🏊 Natação"] },
+    { day_name: "Segunda", date: "2026-06-23", is_weekend: false, temp_max: 29, wind_kmh: 15.0, wave_height: 0.5, rain_pct: 40,  weather_icon: "⛅",  sports: ["🏃 Corrida", "🚴 Pedal"] },
+    { day_name: "Terça",   date: "2026-06-24", is_weekend: false, temp_max: 27, wind_kmh: 12.0, wave_height: 0.6, rain_pct: 60,  weather_icon: "🌧️", sports: ["🚴 Pedal"] },
+    { day_name: "Quarta",  date: "2026-06-25", is_weekend: false, temp_max: 28, wind_kmh: 14.0, wave_height: 0.4, rain_pct: 30,  weather_icon: "⛅",  sports: ["🏃 Corrida", "🚴 Pedal", "🏊 Natação"] }
+  ],
+  upcoming_events: [
+    { name: "Wind of Hope 5K", date: "2026-06-28", type: "Corrida 5k", url: "https://racecaribbean.com/events", days_away: 9 },
+    { name: '"More Than An Athlete" Charity 5K', date: "2026-07-04", type: "Corrida 5k", url: "https://racecaribbean.com/events", days_away: 15 }
+  ]
+};
+
+function renderAlerts(alerts) {
+  const banner = document.getElementById("alert-banner");
+  if (!alerts.length) { banner.style.display = "none"; return; }
+  banner.innerHTML = alerts.map(a => {
+    const urlMatch = a.match(/https?:\/\/\S+/);
+    const text = urlMatch ? a.replace(urlMatch[0], "").trim() : a;
+    const link = urlMatch ? `<a href="${urlMatch[0]}" target="_blank">Ver / Inscrever →</a>` : "";
+    return `<div class="alert-item">${text}${link}</div>`;
+  }).join("");
+}
+
+function renderSportsGrid(forecast) {
+  const grid = document.getElementById("sports-grid");
+  grid.innerHTML = forecast.map(d => `
+    <div class="sports-day ${d.is_weekend ? "weekend" : ""}">
+      <div class="sports-day-name">${d.day_name.slice(0,3)}</div>
+      <div class="sports-day-date">${d.date.slice(5)}</div>
+      <div class="sports-weather-icon">${d.weather_icon}</div>
+      <div class="sports-temp">${d.temp_max}°C</div>
+      <div class="sports-wind">💨 ${d.wind_kmh}</div>
+      <div class="sports-icons">
+        ${d.sports.length ? d.sports.map(s => s.split(" ")[0]).join("<br>") : '<span class="no-sport">—</span>'}
+      </div>
+    </div>
+  `).join("");
+}
+
+function renderEvents(events) {
+  const list = document.getElementById("events-list");
+  if (!events.length) {
+    list.innerHTML = '<div style="color:#475569;font-size:0.85rem;">Nenhum evento confirmado nos próximos 30 dias.</div>';
+    return;
+  }
+  list.innerHTML = events.map(e => `
+    <div class="event-list-item">
+      <span class="event-badge">${e.type}</span>
+      <span class="event-list-name">${e.name}</span>
+      <span class="event-list-date">${e.date} · ${e.days_away}d</span>
+      <button class="event-cal-btn" onclick="window.open('${e.url}','_blank')">📅 Inscrever</button>
+    </div>
+  `).join("");
+}
+
+renderAlerts(SPORTS_DATA.alerts);
+renderSportsGrid(SPORTS_DATA.forecast);
+renderEvents(SPORTS_DATA.upcoming_events);
+</script>
 
 </body>
 </html>
